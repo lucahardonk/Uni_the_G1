@@ -2,6 +2,8 @@
 
 Public documentation and engineering log of experiments, live demonstrations, and lessons learned with **Uni**, my **Unitree G1** humanoid robot.
 
+![Uni (Unitree G1) at the Dec 2026 Christmas Party live demo](experiments/2026-12-christmas-party/media/uni_natale_26.jpeg)
+
 > **Why documentation-only?**  
 > This repository intentionally contains **only public write-ups, experiment notes, photos, and videos** — no source code, network configurations, or credentials — to keep the underlying control and AI stack safe while openly sharing real-world robotics results.
 
@@ -20,7 +22,7 @@ Public documentation and engineering log of experiments, live demonstrations, an
 
 | Date | Experiment / Event | Highlights | Status |
 | :--- | :--- | :--- | :--- |
-| 2026-12-20 | [Christmas Party Live Demo](experiments/2026-12-christmas-party/README.md) | Live dance routines, voice conversation with guests, dynamic knowledge-graph memory expansion, real-world latency & audio-filtering analysis | Completed (media incoming) |
+| 2026-12-20 | [Christmas Party Live Demo](experiments/2026-12-christmas-party/README.md) | Live dance routines, voice conversation with guests, dynamic knowledge-graph memory expansion, real-world latency & audio-filtering analysis | Completed (photo added, videos incoming) |
 
 ---
 

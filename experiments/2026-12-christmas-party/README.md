@@ -2,6 +2,8 @@
 
 A real-world, unscripted public demonstration of **Uni (Unitree G1)** interacting with guests during a crowded Christmas party.
 
+![Uni (Unitree G1) at the Dec 2026 Christmas Party](media/uni_natale_26.jpeg)
+
 ---
 
 ## Objectives
@@ -42,15 +44,16 @@ Based on the field observations from this demo, the next iteration focuses on th
 
 ## Photos & Videos
 
-> Media assets will be placed in [`media/`](media/) and embedded below once curated.
-
-<!-- Uncomment and update filenames after uploading to experiments/2026-12-christmas-party/media/ -->
-<!--
 ### Photos
-![Uni dancing at the Christmas party](media/uni_christmas_dance.jpg)
-![Uni talking with guests](media/uni_christmas_conversation.jpg)
+
+![Uni (Unitree G1) at the Christmas party live demo](media/uni_natale_26.jpeg)
 
 ### Videos
+
+> Video clips can be dropped into [`media/`](media/) and linked below.
+
+<!-- Uncomment and update filenames after uploading video clips to media/ -->
+<!--
 - [Live Dance Demo](media/uni_christmas_dance.mp4)
 - [Live Conversation Clip](media/uni_christmas_chat.mp4)
 -->
